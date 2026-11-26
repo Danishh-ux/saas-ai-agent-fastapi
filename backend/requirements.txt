@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+motor
+google-genai
+chromadb
+sentence-transformers
+
+# testing
+pytest
+httpx
